@@ -1,3 +1,3 @@
 # Weather Update
 
-Toronto: 3.19°C
+Toronto: 0.43°C
