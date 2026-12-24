@@ -1,3 +1,3 @@
 # Weather Update
 
-Toronto: 10.16°C
+Toronto: 12.77°C
